@@ -58,7 +58,7 @@ class Settings:
         self.discovery_rate_limit: float = _get_float("DISCOVERY_RATE_LIMIT", 3.0)
         self.discovery_timeout: int = _get_int("DISCOVERY_TIMEOUT", 15)
         self.discovery_max_results: int = _get_int("DISCOVERY_MAX_RESULTS_PER_QUERY", 10)
-        self.duckduckgo_enabled: bool = _get_bool("DUCKDUCKGO_ENABLED", True)
+        self.duckduckgo_enabled: bool = _get_bool("DUCKDUCKGO_ENABLED", False)
         self.brave_api_key: str = os.getenv("BRAVE_API_KEY", "").strip()
         self.serper_api_key: str = os.getenv("SERPER_API_KEY", "").strip()
 
