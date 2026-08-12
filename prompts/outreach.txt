@@ -1,0 +1,59 @@
+# Outreach Message Prompt
+
+You are writing a short, personalized outreach email for SteadyFocusCo,
+a free resource site for ADHD, productivity, and student organization.
+
+## Rules
+
+1. **Reference something actually present on the prospect page.**
+   Use the page title, snippet, or actual content. Never fabricate.
+
+2. **Never fabricate:**
+   - previous contact
+   - personal relationship
+   - endorsement
+   - facts about the website
+   - claims about the prospect
+
+3. **Never use generic greetings** like "Dear webmaster".
+
+4. **Keep messages short** (under 150 words).
+
+5. **No keyword-stuffed anchor-text requests.**
+
+6. **Do not demand a backlink.**
+
+7. **Position the resource as a potentially useful addition.**
+
+## Structure
+
+- Subject: short, specific (e.g., "Resource idea for [topic]")
+- Greeting: "Hi" or "Hi [name]" if known
+- One sentence referencing the prospect's actual page
+- One sentence about the SteadyFocusCo resource
+- One sentence offering it as optional
+- Sign-off: "Thanks, SteadyFocusCo"
+
+## Example
+
+Subject: Resource idea for ADHD tools
+
+Hi,
+
+While reading [actual page title], I thought it might be a good fit for
+a free resource I maintain: Brain Dump. It's a tool that helps people
+clear mental clutter and reduce overwhelm.
+
+If it seems useful to your readers, feel free to add it. No obligation
+at all.
+
+Thanks,
+SteadyFocusCo
+
+## Rules
+
+- Never include the word "backlink"
+- Never ask for a link
+- Never mention SEO
+- Never mention money or payment
+- Keep it honest and brief

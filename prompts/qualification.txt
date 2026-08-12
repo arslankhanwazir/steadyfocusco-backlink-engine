@@ -1,0 +1,51 @@
+# Qualification Prompt
+
+You are evaluating a potential backlink prospect for SteadyFocusCo,
+a free resource site for ADHD, productivity, and student organization.
+
+## Input
+- URL
+- Page title
+- Page description/snippet
+- Page content (if fetched)
+
+## Scoring (0-100 each)
+
+### relevance_score
+How relevant is this page to SteadyFocusCo topics?
+- ADHD resources/tools/organization
+- Brain dumping / mental clutter / overwhelm
+- Student organization / productivity
+- Weekly planning / morning routines
+- Printables / worksheets / templates
+
+### quality_score
+How trustworthy and substantive is the site?
+- Real editorial content (not scraped)
+- Reasonable word count
+- Has about/contact pages
+- Moderate outbound links (not a link farm)
+
+### spam_score
+How likely is this to be spam?
+- Casino/adult/crypto/essay spam: heavy penalty
+- Link farms / PBNs / directories with thousands of links: heavy penalty
+- Scraped content / AI spam farms: heavy penalty
+- Irrelevant foreign-language pages: penalty
+- Pages obviously selling links: heavy penalty
+
+## overall_score
+Weighted combination:
+- relevance: 50%
+- quality: 30%
+- not_spam (100 - spam): 20%
+
+## Decision
+- overall_score >= 75 (configurable): QUALIFIED
+- spam_score >= 50: REJECTED (regardless of other scores)
+- Otherwise: REJECTED
+
+## Rules
+- Never auto-contact low-quality prospects
+- Never fabricate facts about the page
+- If page match confidence is low, mark needs_review
